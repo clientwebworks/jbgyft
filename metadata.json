@@ -1,0 +1,6 @@
+{
+  "name": "Landing Page Móvel Alta Conversão",
+  "description": "Landing page otimizada para dispositivos móveis, focada em tráfego direto pago, com estrutura de alta conversão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
